@@ -1,11 +1,27 @@
-﻿__pycache__/
-*.pyc
-*.log
-*.tmp
-*.bak
+# Build outputs & ROMs (never commit copyrighted ROMs or BIOS files)
+build/
+roms/
 *.gba
-*.iso
+*.gbc
+*.gb
+*.bin
 *.sav
-.env
-kilo.json
-work/
+*.ss*
+*.sgm
+*.ips
+*.ups
+
+# Keep official BPS patches under patch/
+!patch/*.bps
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

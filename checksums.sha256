@@ -1,0 +1,9 @@
+# Golden Sun (USA, Europe) [AGSE] — Verified SHA-256 Checksums
+# Clean Base ROM (8,388,608 bytes | CRC32: E1FB68E8 | SHA1: 5c4695205413df7db52b9a184815a07783999971)
+c14f1151897e8d73f25ffdd67e21eebb6dc57973ff2458872ee89fa9060aaca1  Golden Sun (USA, Europe).gba
+
+# BPS1 Patch (225,328 bytes | CRC32: 2144DF1C)
+184660384117f201329a2ab5dddde6eeffaaa18c669931fe441c0fb60d60f420  patch/golden_sun_ar.bps
+
+# Patched Arabic ROM (33,554,432 bytes | CRC32: A84F2821 | SHA1: 0af9e040f77ce777f45955b89edebb89827dcc91)
+851d817a6a1e68d15727b43ced55f6fecf518fc506aa06417e6d944e3738049c  GoldenSun_Arabic_v1.0.0.gba

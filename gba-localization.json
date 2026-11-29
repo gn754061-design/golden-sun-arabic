@@ -1,0 +1,15 @@
+{
+  "game": "Golden Sun (USA, Europe)",
+  "game_code": "AGSE",
+  "platform": "GBA",
+  "base_rom": "roms/base/Golden Sun (USA, Europe).gba",
+  "base_size": 8388608,
+  "base_crc32": "E1FB68E8",
+  "base_sha1": "5c4695205413df7db52b9a184815a07783999971",
+  "base_sha256": "c14f1151897e8d73f25ffdd67e21eebb6dc57973ff2458872ee89fa9060aaca1",
+  "patch_file": "patch/golden_sun_ar.bps",
+  "target_size": 33554432,
+  "target_crc32": "A84F2821",
+  "target_sha1": "0af9e040f77ce777f45955b89edebb89827dcc91",
+  "target_sha256": "851d817a6a1e68d15727b43ced55f6fecf518fc506aa06417e6d944e3738049c"
+}
